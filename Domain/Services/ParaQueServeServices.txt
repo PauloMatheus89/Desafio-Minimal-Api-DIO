@@ -1,0 +1,16 @@
+Services (ou Domain Services)
+
+São classes que encapsulam regras de negócio complexas que não pertencem a uma única entidade.
+
+Exemplo: regras de cálculo de impostos, regras de desconto, processamento de pedidos.
+
+Exemplo:
+
+public class CalculadoraPrecoService
+{
+    public decimal CalcularPrecoFinal(Produto produto, int quantidade)
+    {
+        var subtotal = produto.Preco * quantidade;
+        return quantidade >= 10 ? subtotal * 0.9m : subtotal;
+    }
+}

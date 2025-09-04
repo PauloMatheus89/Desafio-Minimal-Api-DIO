@@ -1,0 +1,36 @@
+A pasta DB dentro de Infrastructure serve para concentrar
+tudo o que tem a ver com banco de dados.
+Ou seja, é o lugar onde ficam os detalhes técnicos 
+de como sua aplicação conversa com o banco.
+
+O que geralmente vai em Infrastructure/DB
+
+DbContext (se usar Entity Framework Core)
+
+Classe que representa a conexão e os conjuntos de tabelas (DbSets).
+
+Exemplo:
+
+public class AppDbContext : DbContext
+{
+    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) {}
+
+    public DbSet<Usuario> Usuarios { get; set; }
+}
+
+
+Configurações de mapeamento
+
+Define como suas entidades do Domain serão transformadas em tabelas/colunas.
+
+Exemplo: UsuarioConfiguration.
+
+Migrations
+
+Scripts automáticos gerados pelo EF Core para criar/atualizar o banco.
+
+Seeds (dados iniciais)
+
+Classes ou scripts para popular o banco com dados padrão (usuário admin, configurações iniciais etc.).
+
+Implementações de repositórios (às vezes ficam em Repositories, mas podem estar em DB também).

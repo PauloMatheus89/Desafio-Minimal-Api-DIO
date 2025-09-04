@@ -1,0 +1,20 @@
+Essa camada lida com detalhes técnicos da aplicação: persistência, acesso a APIs externas, logs, envio de e-mails etc.
+
+Ela implementa as interfaces definidas no Domain.
+
+Exemplo: repositórios (ProdutoRepository), contexto do banco (DbContext), configurações de acesso a serviços externos.
+
+public class ProdutoRepository : IProdutoRepository
+{
+    private readonly AppDbContext _context;
+
+    public ProdutoRepository(AppDbContext context)
+    {
+        _context = context;
+    }
+
+    public Produto? ObterPorId(int id)
+    {
+        return _context.Produtos.Find(id);
+    }
+}

@@ -1,0 +1,17 @@
+Entities
+
+São as entidades de negócio (os objetos principais do domínio).
+
+Geralmente refletem tabelas no banco, mas com foco em representar o negócio, não o banco em si.
+
+Exemplo:
+
+public class Produto
+{
+    public int Id { get; set; }
+    public string Nome { get; set; }
+    public decimal Preco { get; set; }
+
+    // Regra de negócio
+    public bool EmPromocao() => Preco < 100;
+}

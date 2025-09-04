@@ -1,0 +1,3 @@
+É a camada que representa as regras de negócio.
+ Nada aqui deve depender de frameworks ou bancos de dados,
+apenas lógica da aplicação.
