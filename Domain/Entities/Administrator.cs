@@ -7,6 +7,8 @@ using System.Threading.Tasks;
 
 namespace MinimalAPI.Domain.Entities
 {
+    //Aqui nos temos um dos modelos que representam as classes do negocio e que serão transformadas em tabelas
+    //no banco de dados
     public class Administrator
     {
         // = default! -> inicializa a propriedade com o valor padrão do tipo

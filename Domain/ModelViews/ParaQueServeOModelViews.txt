@@ -1,0 +1,11 @@
+Representa os dados que você quer enviar ou 
+receber da API, podendo incluir apenas os campos necessários, 
+ou combinando informações de várias entidades.
+
+Segurança: evita expor campos sensíveis do banco de dados.
+
+Flexibilidade: você pode combinar dados de várias entidades em um único DTO para a API.
+
+Separação de responsabilidades: mudanças na estrutura do banco não quebram a API, e mudanças na API não obrigam mudanças no banco.
+
+Validações específicas: você pode colocar atributos [Required], [MaxLength], etc., apenas no DTO, sem poluir a entidade.
